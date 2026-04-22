@@ -1,0 +1,23 @@
+{
+  "skill_name": "performing-iot-firmware-static-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I need to analyze the security of a router firmware image. I have firmware.bin file and want to check for hardcoded credentials, known vulnerabilities, and potential backdoors. Can you help me perform a comprehensive static analysis?",
+      "expected_output": "The skill should provide a step-by-step static analysis workflow including firmware extraction, credential harvesting, binary analysis, and vulnerability scanning. Should include specific commands for binwalk, grep patterns for credentials, and tools like checksec for binary hardening analysis.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I'm conducting a security assessment of IoT devices for our company. We've downloaded firmware from several vendors. I need to perform static analysis to identify security issues without running the firmware. What's the best approach?",
+      "expected_output": "The skill should outline a comprehensive static analysis methodology covering entropy analysis, filesystem extraction, sensitive data discovery, binary reverse engineering, and malware detection. Should emphasize that no hardware is required and provide practical workflows.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you help me reverse engineer this embedded Linux firmware? I want to extract the filesystem, look for default passwords, check for known CVEs in the components, and analyze the web interface for vulnerabilities.",
+      "expected_output": "The skill should provide specific commands for extracting embedded Linux filesystems, searching for credentials in /etc/shadow and config files, identifying component versions for CVE lookup, and analyzing web server CGI scripts and configurations for security issues.",
+      "files": []
+    }
+  ]
+}
